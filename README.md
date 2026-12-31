@@ -221,7 +221,7 @@ Decode checks the identifier, the DLC, and the CRC. A command that fails validat
 
 ## Testing
 
-Every package has GoogleTest coverage, split between pure-math suites and node-level suites.
+Every package has GoogleTest coverage, split between pure-math suites and node-level suites. The ROS-free core build currently runs 245 GoogleTest cases.
 
 | Suite | What it covers |
 | --- | --- |

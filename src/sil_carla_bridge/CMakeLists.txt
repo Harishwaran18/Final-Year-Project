@@ -1,5 +1,6 @@
 cmake_minimum_required(VERSION 3.16)
-project(sil_carla_bridge VERSION 0.1.0 LANGUAGES CXX)
+# C is enabled alongside CXX so PCL's VTK imported targets can resolve MPI::MPI_C.
+project(sil_carla_bridge VERSION 0.1.0 LANGUAGES C CXX)
 
 if(NOT CMAKE_CXX_STANDARD)
   set(CMAKE_CXX_STANDARD 17)
